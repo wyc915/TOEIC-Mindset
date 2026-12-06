@@ -1,30 +1,20 @@
 /** 章節對應的 Material Design Icons */
 const ICONS: Record<string, string> = {
-  '01': 'mdi-chip',
-  '02': 'mdi-code-braces',
-  '03': 'mdi-source-branch',
-  '04': 'mdi-monitor-cellphone',
-  '05': 'mdi-api',
-  '06': 'mdi-database',
-  '07': 'mdi-lightning-bolt',
-  '08': 'mdi-email-fast',
-  '09': 'mdi-sitemap',
-  '10': 'mdi-server-network',
-  '11': 'mdi-speedometer',
-  '12': 'mdi-shield-lock',
-  '13': 'mdi-docker',
-  '14': 'mdi-rocket-launch',
-  '15': 'mdi-chart-line',
-  '16': 'mdi-robot',
-  '17': 'mdi-draw',
-  '18': 'mdi-account-group',
-  '19': 'mdi-memory',
-  '20': 'mdi-language-c',
-  '21': 'mdi-integrated-circuit-chip',
-  '22': 'mdi-timer-cog-outline',
-  '23': 'mdi-bug-check',
-  '24': 'mdi-linux',
-  '25': 'mdi-server',
+  '01': 'mdi-calendar-check',
+  '02': 'mdi-format-letter-case',
+  '03': 'mdi-clock-outline',
+  '04': 'mdi-swap-horizontal',
+  '05': 'mdi-scale-balance',
+  '06': 'mdi-account-multiple',
+  '07': 'mdi-link-variant',
+  '08': 'mdi-family-tree',
+  '09': 'mdi-shape-outline',
+  '10': 'mdi-chart-bar',
+  '11': 'mdi-image-outline',
+  '12': 'mdi-headphones',
+  '13': 'mdi-file-document-outline',
+  '14': 'mdi-cards-outline',
+  '15': 'mdi-flag-checkered',
 }
 
 export function chapterIcon(slug: string): string {
@@ -35,16 +25,16 @@ export function chapterLabel(order: number | null): string {
   return order == null ? '附錄' : String(order).padStart(2, '0')
 }
 
-export type Track = 'software' | 'firmware' | 'appendix'
+export type Track = 'grammar' | 'strategy' | 'appendix'
 
-/** 章節所屬學習軌：01–18 軟體、19 起韌體、無序號為附錄 */
+/** 章節所屬學習軌：01–10 文法、11 起題型策略、無序號為附錄 */
 export function chapterTrack(order: number | null): Track {
   if (order == null) return 'appendix'
-  return order >= 19 ? 'firmware' : 'software'
+  return order >= 11 ? 'strategy' : 'grammar'
 }
 
 export const TRACK_LABEL: Record<Track, string> = {
-  software: '軟體工程軌',
-  firmware: '韌體工程軌',
+  grammar: '文法軌',
+  strategy: '題型策略軌',
   appendix: '附錄',
 }
