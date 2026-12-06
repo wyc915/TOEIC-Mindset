@@ -125,6 +125,26 @@ that 可以代替 who / which，但有兩個例外：
 
 **答案：(A)**。🔴 後面是完整句子，意思「是否」→ whether。
 
+### Q8. The manual ------- you lent me was very helpful. (A) who (B) whose (C) which (D) what
+
+**答案：(C)**。先行詞 manual 是物，後面 you lent me 缺受詞 → 受格 which（也可用 that 或省略）。
+
+### Q9. The award will go to the employee ------- sales figures are the highest this year. (A) who (B) whose (C) which (D) whom
+
+**答案：(B)**。後面接名詞 sales figures（員工的銷售數字）→ 所有格 whose。
+
+### Q10. Please let us know ------- you would like to receive the newsletter by mail or by e-mail. (A) what (B) whether (C) which (D) that
+
+**答案：(B)**。後面有 A or B，意思「是否 / 是…還是…」→ whether。
+
+### Q11. The restaurant ------- we had lunch yesterday is famous for its seafood. (A) which (B) where (C) when (D) what
+
+**答案：(B)**。先行詞是地點，後面 we had lunch 是完整句子 → where。
+
+### Q12. ------- wins the design contest will receive a $1,000 prize. (A) Who (B) Whoever (C) Whatever (D) Whom
+
+**答案：(B)**。🔴 前面沒有先行詞，意思「無論誰」，在句中當主詞 → Whoever（= Anyone who）。
+
 ## 本章回顧
 
 - 人 who、物 which、後面接名詞 whose；逗號與介系詞後不用 that

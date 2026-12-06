@@ -119,6 +119,26 @@
 
 **答案：(C)**。🔴 兩台中的「另一台」→ the other。
 
+### Q8. The CEO thanked the employees for ------- hard work this year. (A) they (B) them (C) their (D) theirs
+
+**答案：(C)**。名詞 hard work 前 → 所有格。
+
+### Q9. The blue umbrella is mine, and the black one is -------. (A) her (B) hers (C) she (D) herself
+
+**答案：(B)**。後面沒有名詞，表示「她的（東西）」→ 所有代名詞 hers。
+
+### Q10. ------- of the two candidates has the required experience, so we will continue the search. (A) Both (B) Neither (C) All (D) None
+
+**答案：(B)**。兩者都不符合、動詞是單數 has → Neither。Both 要接複數動詞；All / None 用於三者以上。
+
+### Q11. Mr. Lin is on vacation, so please contact ------- member of the sales team. (A) another (B) other (C) others (D) each other
+
+**答案：(A)**。後面是單數名詞 member → another。
+
+### Q12. Ms. Chen designed the entire website on ------- own. (A) she (B) her (C) hers (D) herself
+
+**答案：(B)**。🔴 on one's own（獨自）用所有格 → on her own。by herself 才用反身代名詞。
+
 ## 本章回顧
 
 - 動詞前主格、動詞 / 介系詞後受格、名詞前所有格、句子完整選反身

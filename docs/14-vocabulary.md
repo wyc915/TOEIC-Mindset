@@ -148,6 +148,26 @@
 
 **答案：(B)**。🔴 be effective as of + 日期（自…起生效）。
 
+### Q7. The store manager is ------- for training all new employees. (A) responsible (B) eligible (C) aware (D) subject
+
+**答案：(A)**。be responsible for（負責）。eligible for 是「有資格得到」，意思不合。
+
+### Q8. Breakfast is ------- for all guests staying at the hotel. (A) complimentary (B) complementary (C) compliment (D) complete
+
+**答案：(A)**。complimentary = 免費招待的；complementary = 互補的。
+
+### Q9. Customers can ------- an order by calling our toll-free number. (A) place (B) take (C) do (D) give
+
+**答案：(A)**。place an order（下訂單）。
+
+### Q10. The rapid growth in online sales has greatly ------- the company's profits. (A) effected (B) affected (C) effective (D) affection
+
+**答案：(B)**。動詞「影響」→ affect；effect 通常當名詞。
+
+### Q11. The contract can be ------- for another year if both parties agree. (A) expanded (B) extended (C) enlarged (D) raised
+
+**答案：(B)**。🔴 延長「期限」用 extend；expand / enlarge 是擴大規模、尺寸。
+
 ## 本章回顧
 
 - 依情境背：辦公室、人事、會議出差、購物物流、財務

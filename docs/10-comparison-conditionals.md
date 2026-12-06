@@ -115,6 +115,26 @@
 
 **答案：(B)**。the + 比較級, the + 比較級：越早報名，越可能有位子。
 
+### Q8. The Grand Palace is the ------- hotel in the city. (A) more expensive (B) most expensive (C) expensive (D) expensively
+
+**答案：(B)**。the ___ + in the city → 最高級。
+
+### Q9. The new printer works twice as ------- as the old one. (A) fast (B) faster (C) fastest (D) fastness
+
+**答案：(A)**。twice as + **原級** + as。
+
+### Q10. If I ------- more free time, I would join the company's tennis club. (A) have (B) had (C) will have (D) had had
+
+**答案：(B)**。主要子句 would + V → 與現在事實相反，if 子句用過去式。
+
+### Q11. ------- we known about the traffic jam, we would have taken another route. (A) If (B) Should (C) Had (D) Have
+
+**答案：(C)**。主要子句 would have p.p.，空格後是 we known（p.p.）→ Had 倒裝（= If we had known）。
+
+### Q12. Rarely ------- the director approve requests without reviewing them first. (A) do (B) does (C) is (D) has
+
+**答案：(B)**。🔴 否定副詞 Rarely 放句首 → 倒裝；主詞 the director 單數、後接原形 approve → does。
+
 ## 本章回顧
 
 - as…as 原級、than 比較級、the…of / in 最高級；much / far 修飾比較級

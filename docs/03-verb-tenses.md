@@ -103,6 +103,26 @@
 
 **答案：(D)**。🔴 by + 未來時間 → 未來完成式。
 
+### Q7. Ms. Grant usually ------- the 7:30 train to work. (A) take (B) takes (C) took (D) taking
+
+**答案：(B)**。usually → 現在簡單式；主詞 Ms. Grant 是第三人稱單數 → takes。
+
+### Q8. The client ------- the contract yet. (A) doesn't sign (B) didn't sign (C) hasn't signed (D) won't sign
+
+**答案：(C)**。yet（還沒）→ 現在完成式否定。
+
+### Q9. We ------- you as soon as your order is ready for pickup. (A) contact (B) contacted (C) will contact (D) have contacted
+
+**答案：(C)**。as soon as 子句用現在式（is），**主要子句**才用 will 表示未來。
+
+### Q10. Over the past five years, Delta Logistics ------- its workforce by 30 percent. (A) increases (B) increased (C) has increased (D) will increase
+
+**答案：(C)**。over the past + 一段時間 → 現在完成式。
+
+### Q11. By the time Mr. Ahn retires next year, he ------- for the firm for 35 years. (A) works (B) worked (C) has worked (D) will have worked
+
+**答案：(D)**。🔴 by the time + 現在式（表未來）→ 主要子句用未來完成式。
+
 ## 本章回顧
 
 - **先找時間副詞**：ago / last → 過去；since / for / so far → 完成；next / soon → 未來

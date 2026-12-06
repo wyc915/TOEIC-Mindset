@@ -131,6 +131,30 @@ ask, require, encourage, allow, permit, enable, remind, invite, advise, expect +
 
 **答案：(A)**。🔴 suggest that + 主詞 + (should) 原形動詞。
 
+### Q8. The equipment in the laboratory ------- checked every month. (A) is (B) are (C) were (D) have been
+
+**答案：(A)**。equipment 是不可數名詞 → 單數；every month → 現在式。
+
+### Q9. A number of customers ------- complained about the late deliveries. (A) has (B) have (C) is (D) was
+
+**答案：(B)**。a number of（許多）+ 複數名詞 → 複數動詞。
+
+### Q10. Ms. Ruiz has agreed ------- next week's training session. (A) lead (B) to lead (C) leading (D) led
+
+**答案：(B)**。agree + to V。
+
+### Q11. Employees should avoid ------- personal calls during business hours. (A) make (B) to make (C) making (D) made
+
+**答案：(C)**。avoid + V-ing。
+
+### Q12. The manager let the new employees ------- early on Friday. (A) leave (B) to leave (C) leaving (D) left
+
+**答案：(A)**。使役動詞 let + 人 + 原形動詞。
+
+### Q13. Our company is dedicated to ------- high-quality products at affordable prices. (A) provide (B) provides (C) providing (D) provided
+
+**答案：(C)**。🔴 be dedicated to 的 to 是介系詞 → V-ing。
+
 ## 本章回顧
 
 - 跳過介系詞片語與關係子句找主詞；the number of 單數、a number of 複數

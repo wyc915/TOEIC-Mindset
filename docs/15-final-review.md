@@ -84,7 +84,7 @@
 
 ## 模擬試題
 
-> 綜合測驗：10 題混合 Part 5 考點，限時 3 分鐘。
+> 綜合測驗：15 題混合 Part 5 考點，限時 5 分鐘（每題 20 秒）。
 
 ### Q1. Ms. Ito has worked for the company ------- 2019. (A) for (B) since (C) during (D) by
 
@@ -125,6 +125,26 @@
 ### Q10. ------- the shipment arrive damaged, please contact us within 48 hours. (A) If (B) Should (C) Unless (D) Although
 
 **答案：(B)**。🔴 主詞 the shipment 是第三人稱單數，動詞卻是原形 arrive → 倒裝假設 Should（= If the shipment should arrive damaged）。口訣：**空格 + 主詞 + 原形動詞 → Should**。
+
+### Q11. The museum is open ------- 6 p.m. on weekdays. (A) by (B) until (C) since (D) within
+
+**答案：(B)**。be open 是持續狀態 → until。
+
+### Q12. Ms. Kato is one of the most ------- engineers on our team. (A) skill (B) skills (C) skilled (D) skillfully
+
+**答案：(C)**。the most + 形容詞 + 名詞 → skilled（熟練的）。
+
+### Q13. The package ------- yesterday, but no one has opened it yet. (A) delivered (B) was delivered (C) delivers (D) is delivering
+
+**答案：(B)**。包裹「被送達」、yesterday → 過去式被動。
+
+### Q14. All visitors must wear ------- ID badges at all times. (A) they (B) them (C) their (D) theirs
+
+**答案：(C)**。名詞 ID badges 前 → 所有格。
+
+### Q15. The survey results were ------- to the management team. (A) surprise (B) surprised (C) surprising (D) surprisingly
+
+**答案：(C)**。結果「令人驚訝」→ -ing。
 
 ## 本章回顧
 

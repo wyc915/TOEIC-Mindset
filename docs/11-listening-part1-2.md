@@ -116,6 +116,26 @@
 
 **答案：(B)**。選擇疑問句，選其中之一；不能用 Yes / No。
 
+### Q6. 照片：一名男子站在影印機前操作，身旁沒有其他人。(A) He's putting on a jacket. (B) He's using a copy machine. (C) He's drinking some coffee. (D) A copier is being repaired.
+
+**答案：(B)**。(A) putting on 是「正在穿」的動作，照片沒有；(C) 看不到咖啡；(D) 照片中沒有人在修理。
+
+### Q7. "How often do you travel for work?" (A) About twice a month. (B) By plane. (C) To Singapore.
+
+**答案：(A)**。How often 問頻率。(B) 回答 How；(C) 回答 Where。
+
+### Q8. "Why was the board meeting postponed?" (A) Next Thursday. (B) The director is sick today. (C) In the main conference room.
+
+**答案：(B)**。Why 問原因。(A) 回答 When；(C) 回答 Where。
+
+### Q9. "You've finished the budget report, haven't you?" (A) Not yet, but I'll be done by noon. (B) The budget is quite limited. (C) Yes, they did.
+
+**答案：(A)**。附加問句其實是在確認「是否完成」，Not yet + 補充說明是自然回答。(B) 重複 budget 是陷阱；(C) 主詞 they 對不上。
+
+### Q10. "Why don't we hire a temporary assistant?" (A) Because the office was full. (B) That sounds like a good idea. (C) He was hired last year.
+
+**答案：(B)**。🔴 Why don't we…? 是「提議」不是問原因，回應接受或拒絕。(A) 用 Because 是陷阱；(C) 重複 hire。
+
 ## 本章回顧
 
 - Part 1：先看照片、排除「看不到的東西」，無人照片的 is being p.p. 多半錯

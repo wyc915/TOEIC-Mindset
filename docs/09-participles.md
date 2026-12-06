@@ -108,6 +108,26 @@
 
 **答案：(B)**。🔴 固定用法 unless otherwise noted（除非另有說明）。
 
+### Q8. The training session was so ------- that several participants fell asleep. (A) bored (B) boring (C) bore (D) bores
+
+**答案：(B)**。修飾事物（課程）讓人覺得無聊 → boring。
+
+### Q9. Please return the ------- contract to our office by Friday. (A) sign (B) signing (C) signed (D) signature
+
+**答案：(C)**。合約是「被簽署的」→ signed。
+
+### Q10. Employees ------- to attend the conference must submit a request by Monday. (A) wish (B) wishing (C) wished (D) to wish
+
+**答案：(B)**。= Employees who wish to…，員工主動「希望」→ wishing。句子已有主要動詞 must submit，所以不能選 wish。
+
+### Q11. When ------- the online form, please use your full legal name. (A) fill out (B) filling out (C) filled out (D) to fill out
+
+**答案：(B)**。When + V-ing（你主動填表）。
+
+### Q12. ------- by many critics, the film became a box office hit. (A) Praise (B) Praising (C) Praised (D) To praise
+
+**答案：(C)**。🔴 電影是「被」影評稱讚 → 過去分詞構句 Praised。
+
 ## 本章回顧
 
 - -ing：讓人覺得、主動；-ed：人感到、被動

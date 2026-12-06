@@ -115,6 +115,22 @@
 
 先把四個選項的關鍵字逐一在文章中找到並刪除，剩下找不到的那個就是答案。這類題目最花時間，**550 目標可以先跳過，最後有時間再做**。
 
+### Q5. Part 6：「We are pleased to announce that Dr. Lin will join our clinic next month. -------, she worked at City Hospital for ten years.」(A) Previously (B) Therefore (C) Instead (D) However
+
+**答案：(A)**。下個月加入，在那之前她在市立醫院工作 → 時間順序「先前」Previously。
+
+### Q6. Part 6 選句子：「Our office will move to 25 Park Road on May 1. ------- Please update your records accordingly.」(A) The new address will appear on all invoices from that date. (B) Our lunch menu has also changed. (C) Thank you for applying for the position. (D) The meeting went very well.
+
+**答案：(A)**。前一句講搬家，後一句請對方更新資料 → 選能連接「新地址」的句子。其他選項提到前文沒有的主題。
+
+### Q7. Part 7 推論：Email 寫「Please note that the 20% discount applies only to orders placed through our website.」題目「What is suggested about the discount?」(A) It is not available for phone orders. (B) It ends next week. (C) It applies to all customers' first order. (D) It requires a membership card.
+
+**答案：(A)**。「只適用網站訂單」→ 推論電話訂購沒有折扣。(B)(C)(D) 文章沒有根據。
+
+### Q8. 多篇閱讀：第一篇價目表「Room A：最多 10 人，$100；Room B：最多 20 人，$150；Room C：最多 40 人，$250」，第二篇 Email 寫「We expect about 15 attendees.」題目「How much will the company most likely pay?」(A) $100 (B) $150 (C) $250 (D) $400
+
+**答案：(B)**。🔴 交叉資訊題：Email 給人數（15 人）→ 回價目表找能容納 15 人的最小會議室 Room B。
+
 ## 本章回顧
 
 - Part 6：時態看全文、連接副詞看邏輯、選句子看前後一句

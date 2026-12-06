@@ -136,6 +136,26 @@ flowchart TD
 
 **答案：(C)**。所有格 your + ___ → 名詞。「提交」的是申請書 application，不是人 applicant。
 
+### Q8. The store is offering ------- prices on all office furniture this week. (A) compete (B) competitive (C) competition (D) competitively
+
+**答案：(B)**。___ + 名詞 prices → 形容詞。competitive prices（有競爭力的價格）是高頻搭配。
+
+### Q9. Mr. Patel was praised for his ------- to detail. (A) attend (B) attentive (C) attention (D) attentively
+
+**答案：(C)**。所有格 his + ___ → 名詞。attention to detail（注重細節）是固定說法。
+
+### Q10. Please read the safety instructions ------- before using the machine. (A) careful (B) carefully (C) care (D) carefulness
+
+**答案：(B)**。read the instructions 已是完整句子 → 副詞修飾動詞。
+
+### Q11. Several ------- for the manager position were interviewed yesterday. (A) applications (B) applicants (C) apply (D) applying
+
+**答案：(B)**。Several + 複數名詞，且「被面試」的是人 → applicants。applications 是申請書，不會被面試。
+
+### Q12. The new file-sharing system makes it ------- for staff to work together. (A) easy (B) easily (C) ease (D) easiness
+
+**答案：(A)**。🔴 make + it + **形容詞** + for 人 + to V（讓…變得容易）。it 是受詞，後面補充說明受詞的狀態要用形容詞。
+
 ## 本章回顧
 
 - 先看選項：四個選項同字根 → 詞性題，**只看空格前後**

@@ -135,6 +135,30 @@
 
 **答案：(A)**。🔴 後面是完整子句，意思「只要」→ as long as。其他三個都是介系詞。
 
+### Q9. The museum will be closed for two weeks ------- renovations. (A) because (B) due to (C) although (D) unless
+
+**答案：(B)**。後接名詞 renovations，意思「因為」→ 介系詞 due to。
+
+### Q10. The seminar will be held ------- Tuesday, March 4. (A) in (B) at (C) on (D) by
+
+**答案：(C)**。星期 / 日期 → on。
+
+### Q11. Mr. Okada will manage the office ------- Ms. Brown is away on business. (A) during (B) while (C) despite (D) because of
+
+**答案：(B)**。後接完整子句 → 連接詞 while。during 後面要接名詞。
+
+### Q12. The new model is expensive, ------- it is very popular among young customers. (A) but (B) so (C) because (D) despite
+
+**答案：(A)**。「貴」與「受歡迎」是轉折關係 → but。despite 是介系詞，不能接子句。
+
+### Q13. Neither the manager ------- her assistant was available to answer the phone. (A) or (B) and (C) nor (D) but
+
+**答案：(C)**。neither A nor B。
+
+### Q14. ------- the merger is complete, the two companies will share one headquarters. (A) Once (B) During (C) Despite (D) Regarding
+
+**答案：(A)**。🔴 後接完整子句，意思「一旦」→ 連接詞 Once；其他三個都是介系詞。
+
 ## 本章回顧
 
 - **後面接名詞 → 介系詞；接子句 → 連接詞；句號 / 分號後加逗號 → 連接副詞**

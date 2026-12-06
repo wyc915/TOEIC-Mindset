@@ -62,7 +62,7 @@ flowchart LR
 
 ## 5. 圖表題與意圖題 🔴
 
-**圖表題**（Look at the graphic. …）：題目附一張表格、地圖、價目表或行程表。
+**圖表題**（Look at the graphic. …，Part 3 與 Part 4 都會出現）：題目附一張表格、地圖、價目表或行程表。
 
 - 對話中**不會直接說出答案**，而是說出**表上另一欄**的資訊
 - 例：選項是 4 個價格 → 對話會說「我要 **Model B**」，你要從表格找出 Model B 的價格
@@ -111,6 +111,22 @@ flowchart LR
 ### Q4. 電話留言開頭「Hi, Mr. Davis. This is Karen from Bright Dental Clinic. I'm calling to remind you about your appointment tomorrow…」最可能的題目與答案是？
 
 題目：**What is the purpose of the call?** → 答案：**To remind a patient of an appointment**（提醒預約）。說話者身分：在牙醫診所工作的人（a clinic receptionist）。
+
+### Q5. 對話中聽到 boarding pass、gate 和 carry-on bag。題目「Where most likely are the speakers?」(A) At a train station (B) At an airport (C) At a hotel (D) At a travel agency
+
+**答案：(B)**。身分 / 地點題靠關鍵字推論：登機證、登機門、隨身行李 → 機場。
+
+### Q6. 男：「Could you look over my slides before the meeting?」女：「I have a client call in five minutes.」題目「What does the woman imply?」(A) She is unable to help right now. (B) She will call the client later. (C) The meeting has been canceled. (D) The slides need more data.
+
+**答案：(A)**。意圖題：她沒有直接拒絕，但「五分鐘後有客戶電話」暗示現在沒空幫忙。
+
+### Q7. 女子說「Why don't you contact the supplier directly?」題目「What does the woman suggest the man do?」(A) Visit a factory (B) Reach out to a vendor (C) Cancel an order (D) Check a website
+
+**答案：(B)**。建議題聽 Why don't you…；contact the supplier 換句話說成 reach out to a vendor。
+
+### Q8. Part 4 廣播：「Flight 208 to Tokyo has been delayed due to heavy snow at the destination.」題目「Why is the flight delayed?」(A) A mechanical problem (B) Bad weather conditions (C) A crew shortage (D) A runway closure
+
+**答案：(B)**。heavy snow 換句話說成 bad weather conditions。
 
 ## 本章回顧
 

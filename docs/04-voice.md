@@ -120,6 +120,26 @@ flowchart LR
 
 **答案：(B)**。🔴 Ms. Lopez 是「被頒獎」的人，give 有雙受詞，被動後仍接 the award。
 
+### Q7. The quarterly report ------- by the finance team last week. (A) prepared (B) was prepared (C) is preparing (D) will be prepared
+
+**答案：(B)**。報告「被準備」、後面接 by、last week → 過去式被動。
+
+### Q8. Visitors are ------- to wear safety helmets in the construction area. (A) require (B) requiring (C) required (D) requirement
+
+**答案：(C)**。be required to V。
+
+### Q9. A serious error ------- during the system update last night. (A) occurred (B) was occurred (C) has been occurred (D) is occurred
+
+**答案：(A)**。occur 是不及物動詞，沒有被動。
+
+### Q10. The proposal ------- by the board before it can be implemented. (A) must approve (B) must be approved (C) must have approved (D) must approving
+
+**答案：(B)**。提案「被批准」、後面接 by → 助動詞被動 must be p.p.。
+
+### Q11. All participants ------- a certificate at the end of the workshop. (A) will give (B) will be given (C) giving (D) have given
+
+**答案：(B)**。🔴 參加者是「被給予」證書的人；give 有雙受詞，被動後仍接 a certificate（見本章第 5 節）。
+
 ## 本章回顧
 
 - 被動 = **be + p.p.**，進行式被動 = **being p.p.**，完成式被動 = **been p.p.**
