@@ -37,7 +37,11 @@ export class MarkdownContentRepository implements ContentRepository {
   }
 
   async listChapters(): Promise<ChapterMeta[]> {
-    return (await this.loadDocs()).map((d) => this.toMeta(d))
+    return (await this.loadDocs()).map((d) => {
+      const { html } = renderMarkdown(d.src, { baseURL: this.baseURL, dropTitle: true })
+      const quizIds = [...html.matchAll(/<div class="quiz" id="([^"]+)"/g)].map((m) => m[1])
+      return { ...this.toMeta(d), quizIds }
+    })
   }
 
   async getChapter(slug: string): Promise<Chapter | null> {

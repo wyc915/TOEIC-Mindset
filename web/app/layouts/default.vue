@@ -8,6 +8,7 @@ const { records: examRecords } = useExamRecords()
 const { mdAndUp, md } = useDisplay()
 const route = useRoute()
 const { isRead, read } = useProgress()
+const { isComplete } = useQuizRecords()
 const themeMode = useThemeMode()
 
 const drawer = ref(false)
@@ -80,6 +81,11 @@ onMounted(() => {
           >
             <template #append>
               <span class="d-flex align-center ga-1">
+                <ClientOnly>
+                  <v-icon v-if="isComplete(c.slug, c.quizIds)" icon="mdi-pencil-circle" size="16" color="tertiary">
+                    <v-tooltip activator="parent" location="end">練習題已全部作答</v-tooltip>
+                  </v-icon>
+                </ClientOnly>
                 <v-icon v-if="isRead(c.slug)" icon="mdi-check-circle" size="16" color="success" />
                 <span class="text-caption text-medium-emphasis">{{ chapterLabel(c.order) }}</span>
               </span>

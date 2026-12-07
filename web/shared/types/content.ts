@@ -5,6 +5,8 @@ export interface ChapterMeta {
   order: number | null
   title: string
   summary: string
+  /** 本章可點選作答的練習題 id（用來判斷是否全部作答完畢） */
+  quizIds?: string[]
 }
 
 export interface TocItem {
