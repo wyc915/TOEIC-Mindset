@@ -122,7 +122,7 @@
 
 ## 模擬試題
 
-> 先試著自己回答，再對照參考解析。
+> 點選選項作答，會立即顯示對錯與詳解。
 
 ### Q1. Please make a ------- at least two days before your visit. (A) reservation (B) deadline (C) receipt (D) promotion
 

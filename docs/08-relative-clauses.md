@@ -95,7 +95,7 @@ that 可以代替 who / which，但有兩個例外：
 
 ## 模擬試題
 
-> 先試著自己回答，再對照參考解析。
+> 點選選項作答，會立即顯示對錯與詳解。
 
 ### Q1. Employees ------- wish to attend the workshop should register by Monday. (A) which (B) who (C) whose (D) what
 

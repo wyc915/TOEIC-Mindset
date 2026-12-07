@@ -77,7 +77,7 @@
 
 ## 模擬試題
 
-> 先試著自己回答，再對照參考解析。
+> 點選選項作答，會立即顯示對錯與詳解。
 
 ### Q1. The company ------- its new headquarters in Seoul last month. (A) opens (B) opened (C) has opened (D) will open
 

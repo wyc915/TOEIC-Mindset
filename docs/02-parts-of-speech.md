@@ -106,7 +106,7 @@ flowchart TD
 
 ## 模擬試題
 
-> 先試著自己回答，再對照參考解析。
+> 點選選項作答，會立即顯示對錯與詳解。
 
 ### Q1. The marketing team made a ------- presentation to the board. (A) success (B) succeed (C) successful (D) successfully
 

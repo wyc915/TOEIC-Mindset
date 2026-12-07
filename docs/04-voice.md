@@ -94,7 +94,7 @@ flowchart LR
 
 ## 模擬試題
 
-> 先試著自己回答，再對照參考解析。
+> 點選選項作答，會立即顯示對錯與詳解。
 
 ### Q1. The annual report ------- to all shareholders next week. (A) sends (B) will send (C) will be sent (D) sending
 

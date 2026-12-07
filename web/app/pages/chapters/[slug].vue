@@ -39,13 +39,68 @@ watch(chapter, () => nextTick(observe))
 onBeforeUnmount(() => observer?.disconnect())
 
 // 模擬試題解析：全部展開 / 收合
-const hasQa = computed(() => chapter.value?.html.includes('class="qa"') ?? false)
 const qaOpen = ref(false)
 function toggleAllQa() {
   qaOpen.value = !qaOpen.value
   document.querySelectorAll<HTMLDetailsElement>('.md-content details.qa').forEach((d) => (d.open = qaOpen.value))
 }
 watch(slug, () => (qaOpen.value = false))
+
+// 選擇題：點選項 → 判斷對錯 → 顯示詳解
+const hasDetailsQa = computed(() => chapter.value?.html.includes('<details class="qa"') ?? false)
+const quizTotal = computed(() => chapter.value?.html.match(/class="quiz"/g)?.length ?? 0)
+const quizAnswered = ref(0)
+const quizCorrect = ref(0)
+watch(slug, () => {
+  quizAnswered.value = 0
+  quizCorrect.value = 0
+})
+
+function answerQuiz(btn: HTMLButtonElement) {
+  const quiz = btn.closest<HTMLElement>('.quiz')
+  if (!quiz || quiz.dataset.done) return
+  const answer = quiz.dataset.answer
+  const ok = btn.dataset.key === answer
+  quiz.dataset.done = '1'
+  quiz.classList.add('is-done', ok ? 'is-correct' : 'is-wrong')
+  quiz.querySelectorAll<HTMLButtonElement>('.quiz-opt').forEach((b) => {
+    if (b.dataset.key === answer) b.classList.add('correct')
+    else if (b === btn) b.classList.add('wrong')
+    b.setAttribute('aria-disabled', 'true')
+  })
+  const fb = quiz.querySelector<HTMLElement>('.quiz-feedback')
+  if (fb) {
+    fb.innerHTML = ok
+      ? '<span class="mdi mdi-check-circle"></span>答對了！'
+      : `<span class="mdi mdi-close-circle"></span>答錯了，正確答案是 (${answer})`
+  }
+  const result = quiz.querySelector<HTMLElement>('.quiz-result')
+  if (result) result.hidden = false
+  quizAnswered.value++
+  if (ok) quizCorrect.value++
+}
+
+function resetQuiz() {
+  document.querySelectorAll<HTMLElement>('.md-content .quiz').forEach((quiz) => {
+    delete quiz.dataset.done
+    quiz.classList.remove('is-done', 'is-correct', 'is-wrong')
+    quiz.querySelectorAll('.quiz-opt').forEach((b) => {
+      b.classList.remove('correct', 'wrong')
+      b.removeAttribute('aria-disabled')
+    })
+    const result = quiz.querySelector<HTMLElement>('.quiz-result')
+    if (result) result.hidden = true
+  })
+  quizAnswered.value = 0
+  quizCorrect.value = 0
+  document.querySelector('.md-content .sec-practice')?.scrollIntoView({ behavior: 'smooth' })
+}
+
+function onMdClick(e: MouseEvent) {
+  const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.quiz-opt')
+  if (btn) return answerQuiz(btn)
+  onContentClick(e)
+}
 
 // 只有捲到模擬試題區時才顯示浮動按鈕
 const qaInView = ref(false)
@@ -59,7 +114,7 @@ function observeQa() {
     entries.forEach((e) => (e.isIntersecting ? qaVisible.add(e.target) : qaVisible.delete(e.target)))
     qaInView.value = qaVisible.size > 0
   })
-  document.querySelectorAll('.md-content details.qa').forEach((el) => qaObserver!.observe(el))
+  document.querySelectorAll('.md-content details.qa, .md-content .quiz').forEach((el) => qaObserver!.observe(el))
 }
 onMounted(() => nextTick(observeQa))
 watch(chapter, () => nextTick(observeQa))
@@ -107,23 +162,37 @@ const tocH2 = computed(() => chapter.value?.toc.filter((t) => t.level === 2) ?? 
 
         <ClientOnly>
           <v-fab-transition>
-            <v-btn
-              v-if="hasQa && qaInView"
-              class="qa-fab"
-              color="tertiary-container"
-              size="large"
-              rounded="lg"
-              elevation="3"
-              :prepend-icon="qaOpen ? 'mdi-eye-off-outline' : 'mdi-eye-outline'"
-              @click="toggleAllQa"
-            >
-              {{ qaOpen ? '收合解析' : '展開解析' }}
-            </v-btn>
+            <div v-if="(hasDetailsQa || quizTotal) && qaInView" class="qa-fab">
+              <v-sheet v-if="quizTotal" class="quiz-score" color="surface-container-high" rounded="lg" elevation="3">
+                <v-icon icon="mdi-target" size="20" />
+                答對 <b>{{ quizCorrect }}</b> / 已作答 {{ quizAnswered }}（共 {{ quizTotal }} 題）
+                <v-btn
+                  v-if="quizAnswered"
+                  variant="text"
+                  size="small"
+                  prepend-icon="mdi-restart"
+                  @click="resetQuiz"
+                >
+                  重新作答
+                </v-btn>
+              </v-sheet>
+              <v-btn
+                v-if="hasDetailsQa"
+                color="tertiary-container"
+                size="large"
+                rounded="lg"
+                elevation="3"
+                :prepend-icon="qaOpen ? 'mdi-eye-off-outline' : 'mdi-eye-outline'"
+                @click="toggleAllQa"
+              >
+                {{ qaOpen ? '收合解析' : '展開解析' }}
+              </v-btn>
+            </div>
           </v-fab-transition>
         </ClientOnly>
 
         <!-- eslint-disable-next-line vue/no-v-html -->
-        <div class="md-content" @click="onContentClick" v-html="chapter.html" />
+        <div class="md-content" @click="onMdClick" v-html="chapter.html" />
 
         <v-card color="surface-container" rounded="xl" flat class="pa-4 mt-10 d-flex align-center flex-wrap ga-3">
           <div class="flex-grow-1">

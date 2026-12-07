@@ -97,7 +97,7 @@
 
 ## 模擬試題
 
-> 先試著自己回答，再對照參考解析。
+> 點選選項作答，會立即顯示對錯與詳解；問答題點開即可看參考解析。
 
 ### Q1. Part 6：「Our office will be closed on Monday for maintenance. -------, all calls will be forwarded to our branch in Taichung.」空格應選？(A) However (B) During (C) Instead (D) Therefore
 

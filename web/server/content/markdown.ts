@@ -130,7 +130,37 @@ export function wrapQuestions(html: string): string {
   return html.replace(
     /<h3 id="(q\d+[^"]*)">([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3 |<h2 |<hr|$)/g,
     (_m, id: string, title: string, body: string) =>
+      renderQuiz(id, title, body) ??
       `<details class="qa" id="${id}"><summary>${title}</summary><div class="qa-answer">${body}</div></details>\n`,
+  )
+}
+
+/**
+ * 選擇題（題目含 (A) (B)…、解析含「答案：(X)」）轉成可點選作答的題卡：
+ * 點選項後由前端判斷對錯並顯示詳解。格式不符時回傳 null，維持可展開區塊。
+ */
+function renderQuiz(id: string, title: string, body: string): string | null {
+  const ans = body.match(/答案：\s*\(([A-H])\)/)
+  const start = title.search(/\(A\)\s/)
+  if (!ans || start < 0) return null
+  const parts = title.slice(start).split(/\s*\(([A-H])\)\s*/)
+  const opts: { key: string; text: string }[] = []
+  for (let i = 1; i < parts.length; i += 2) opts.push({ key: parts[i], text: parts[i + 1]?.trim() ?? '' })
+  const sequential = opts.every((o, i) => o.key === String.fromCharCode(65 + i) && o.text)
+  if (opts.length < 2 || !sequential || !opts.some((o) => o.key === ans[1])) return null
+
+  const buttons = opts
+    .map(
+      (o) =>
+        `<button type="button" class="quiz-opt" data-key="${o.key}"><span class="quiz-key">${o.key}</span><span class="quiz-text">${o.text}</span></button>`,
+    )
+    .join('')
+  return (
+    `<div class="quiz" id="${id}" data-answer="${ans[1]}">` +
+    `<div class="quiz-q">${title.slice(0, start).trim()}</div>` +
+    `<div class="quiz-opts">${buttons}</div>` +
+    `<div class="quiz-result" hidden><div class="quiz-feedback"></div><div class="qa-answer">${body}</div></div>` +
+    `</div>\n`
   )
 }
 

@@ -94,7 +94,7 @@
 
 ## 模擬試題
 
-> 先試著自己回答，再對照參考解析。
+> 點選選項作答，會立即顯示對錯與詳解。
 
 ### Q1. 照片：桌上整齊擺著盤子和杯子，沒有人。哪個描述最可能正確？(A) A waiter is setting the table. (B) The table has been set for a meal. (C) Some people are eating dinner. (D) Dishes are being washed.
 

@@ -223,11 +223,113 @@ body {
 
 // ===== 面試題（可展開） =====
 .qa-fab {
-  position: fixed !important;
+  position: fixed;
   right: 24px;
   bottom: 24px;
   z-index: 5;
-  color: rgb(var(--v-theme-on-tertiary-container)) !important;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  > .v-btn { color: rgb(var(--v-theme-on-tertiary-container)) !important; }
+}
+.quiz-score {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px 6px 14px;
+  min-height: 44px;
+  font-size: 0.95rem;
+  b { color: rgb(var(--v-theme-success)); font-size: 1.1rem; }
+}
+
+// ===== 選擇題（點選作答） =====
+.md-content .quiz {
+  margin: 0.75rem 0;
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  background: rgb(var(--v-theme-surface-container));
+  scroll-margin-top: 80px;
+
+  .quiz-q {
+    font-weight: 500;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+  }
+  .quiz-opts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+  }
+  .quiz-opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid rgb(var(--v-theme-outline-variant));
+    border-radius: 12px;
+    background: rgb(var(--v-theme-surface));
+    color: rgb(var(--v-theme-on-surface));
+    font: inherit;
+    line-height: 1.5;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, opacity 0.15s;
+    &:hover {
+      border-color: rgb(var(--v-theme-primary));
+      background: rgba(var(--v-theme-primary), 0.06);
+    }
+    &:focus-visible { outline: 2px solid rgb(var(--v-theme-primary)); outline-offset: 2px; }
+  }
+  .quiz-key {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: rgb(var(--v-theme-secondary-container));
+    color: rgb(var(--v-theme-on-secondary-container));
+  }
+  .quiz-text { padding-top: 1px; }
+
+  &.is-done .quiz-opt {
+    cursor: default;
+    &:hover { border-color: rgb(var(--v-theme-outline-variant)); background: rgb(var(--v-theme-surface)); }
+    &:not(.correct):not(.wrong) { opacity: 0.55; }
+  }
+  .quiz-opt.correct, &.is-done .quiz-opt.correct:hover {
+    border-color: rgb(var(--v-theme-success));
+    background: rgba(var(--v-theme-success), 0.12);
+    .quiz-key { background: rgb(var(--v-theme-success)); color: #fff; }
+  }
+  .quiz-opt.wrong, &.is-done .quiz-opt.wrong:hover {
+    border-color: rgb(var(--v-theme-error));
+    background: rgba(var(--v-theme-error), 0.1);
+    .quiz-key { background: rgb(var(--v-theme-error)); color: #fff; }
+  }
+
+  .quiz-feedback {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0.9rem 0 0.5rem;
+    font-weight: 600;
+    .mdi { font-size: 1.25rem; }
+  }
+  &.is-correct .quiz-feedback { color: rgb(var(--v-theme-success)); }
+  &.is-wrong .quiz-feedback { color: rgb(var(--v-theme-error)); }
+  .qa-answer {
+    padding-top: 0.25rem;
+    border-top: 1px solid rgb(var(--v-theme-outline-variant));
+    > :first-child { margin-top: 0.75rem; }
+    > :last-child { margin-bottom: 0; }
+  }
 }
 .md-content details.qa {
   margin: 0.75rem 0;
