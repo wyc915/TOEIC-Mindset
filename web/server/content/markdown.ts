@@ -109,6 +109,15 @@ export function renderMarkdown(src: string, opts: RenderOptions): RenderResult {
   return { html, toc, title }
 }
 
+/** 單行 Markdown 轉 HTML（不含段落標籤），難度符號轉為標籤 */
+export function renderInline(src: string): string {
+  const md = new MarkdownIt({ html: false })
+  return md.renderInline(src).replace(LEVEL_RE, (e) => {
+    const l = LEVELS[e]
+    return `<span class="lvl lvl-${l.cls}">${l.label}</span>`
+  })
+}
+
 /** 去除 Markdown 語法，取得純文字（搜尋用） */
 export function toPlainText(src: string): string {
   return src

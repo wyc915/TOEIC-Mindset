@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { useDisplay } from 'vuetify'
-import type { ChapterMeta } from '#shared/types/content'
+import type { ChapterMeta, ExamMeta } from '#shared/types/content'
 
 const { data: chapters } = await useFetch<ChapterMeta[]>('/api/chapters', { key: 'chapters' })
+const { data: exams } = await useFetch<ExamMeta[]>('/api/exams', { key: 'exams' })
+const { records: examRecords } = useExamRecords()
 const { mdAndUp, md } = useDisplay()
 const route = useRoute()
 const { isRead, read } = useProgress()
@@ -21,7 +23,10 @@ const title = computed(() => {
   // GitHub Pages 會導向帶結尾斜線的網址，比對前先去除
   const path = route.path.replace(/\/$/, "")
   const c = chapters.value?.find((x) => path === `/chapters/${x.slug}`)
-  return c ? c.title : 'TOEIC Mindset'
+  if (c) return c.title
+  const e = exams.value?.find((x) => path === `/exams/${x.slug}`)
+  if (e) return e.title
+  return path === '/exams' ? '模擬考' : 'TOEIC Mindset'
 })
 
 const readCount = computed(() => chapters.value?.filter((c) => read.value.includes(c.slug)).length ?? 0)
@@ -78,6 +83,27 @@ onMounted(() => {
                 <v-icon v-if="isRead(c.slug)" icon="mdi-check-circle" size="16" color="success" />
                 <span class="text-caption text-medium-emphasis">{{ chapterLabel(c.order) }}</span>
               </span>
+            </template>
+          </v-list-item>
+        </template>
+        <template v-if="exams?.length">
+          <v-list-subheader class="track-subheader">模擬考</v-list-subheader>
+          <v-list-item to="/exams" exact prepend-icon="mdi-clipboard-list-outline" rounded="pill" title="模擬考總覽" />
+          <v-list-item
+            v-for="e in exams"
+            :key="e.slug"
+            :to="`/exams/${e.slug}`"
+            prepend-icon="mdi-clipboard-text-clock-outline"
+            rounded="pill"
+            :title="e.title"
+          >
+            <template #append>
+              <ClientOnly>
+                <span v-if="examRecords[e.slug]?.submittedAt" class="text-caption text-success">
+                  {{ examRecords[e.slug].score }}/{{ examRecords[e.slug].total }}
+                </span>
+                <v-icon v-else-if="examRecords[e.slug]" icon="mdi-progress-pencil" size="16" color="warning" />
+              </ClientOnly>
             </template>
           </v-list-item>
         </template>

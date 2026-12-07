@@ -297,6 +297,12 @@ body {
     color: rgb(var(--v-theme-on-secondary-container));
   }
   .quiz-text { padding-top: 1px; }
+  .quiz-no { margin-right: 0.35em; }
+  .quiz-opt.selected {
+    border-color: rgb(var(--v-theme-primary));
+    background: rgba(var(--v-theme-primary), 0.12);
+    .quiz-key { background: rgb(var(--v-theme-primary)); color: rgb(var(--v-theme-on-primary)); }
+  }
 
   &.is-done .quiz-opt {
     cursor: default;
@@ -446,4 +452,22 @@ body {
       }
     }
   }
+}
+
+// ===== 模擬考 =====
+.exam-wrap {
+  max-width: 880px;
+  margin: 0 auto;
+}
+.exam-bar {
+  position: sticky;
+  top: 72px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 8px 8px 8px 16px;
+  margin-bottom: 1rem;
+  b { color: rgb(var(--v-theme-primary)); }
 }

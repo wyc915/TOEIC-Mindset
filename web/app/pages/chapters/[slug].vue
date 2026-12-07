@@ -51,28 +51,25 @@ const hasDetailsQa = computed(() => chapter.value?.html.includes('<details class
 const quizTotal = computed(() => chapter.value?.html.match(/class="quiz"/g)?.length ?? 0)
 const quizAnswered = ref(0)
 const quizCorrect = ref(0)
-watch(slug, () => {
-  quizAnswered.value = 0
-  quizCorrect.value = 0
-})
+const records = useQuizRecords()
 
-function answerQuiz(btn: HTMLButtonElement) {
-  const quiz = btn.closest<HTMLElement>('.quiz')
-  if (!quiz || quiz.dataset.done) return
+/** 標示一題的作答結果（點選或從紀錄還原） */
+function markQuiz(quiz: HTMLElement, key: string) {
+  if (quiz.dataset.done) return
   const answer = quiz.dataset.answer
-  const ok = btn.dataset.key === answer
+  const ok = key === answer
   quiz.dataset.done = '1'
   quiz.classList.add('is-done', ok ? 'is-correct' : 'is-wrong')
   quiz.querySelectorAll<HTMLButtonElement>('.quiz-opt').forEach((b) => {
     if (b.dataset.key === answer) b.classList.add('correct')
-    else if (b === btn) b.classList.add('wrong')
+    else if (b.dataset.key === key) b.classList.add('wrong')
     b.setAttribute('aria-disabled', 'true')
   })
   const fb = quiz.querySelector<HTMLElement>('.quiz-feedback')
   if (fb) {
     fb.innerHTML = ok
       ? '<span class="mdi mdi-check-circle"></span>答對了！'
-      : `<span class="mdi mdi-close-circle"></span>答錯了，正確答案是 (${answer})`
+      : `<span class="mdi mdi-close-circle"></span>答錯了，你選 (${key})，正確答案是 (${answer})`
   }
   const result = quiz.querySelector<HTMLElement>('.quiz-result')
   if (result) result.hidden = false
@@ -80,7 +77,30 @@ function answerQuiz(btn: HTMLButtonElement) {
   if (ok) quizCorrect.value++
 }
 
-function resetQuiz() {
+function answerQuiz(btn: HTMLButtonElement) {
+  const quiz = btn.closest<HTMLElement>('.quiz')
+  const key = btn.dataset.key
+  if (!quiz || quiz.dataset.done || !key) return
+  markQuiz(quiz, key)
+  records.set(slug.value, quiz.id, key)
+}
+
+/** 進入章節時還原已作答紀錄 */
+function restoreQuiz() {
+  const saved = records.get(slug.value)
+  document.querySelectorAll<HTMLElement>('.md-content .quiz').forEach((quiz) => {
+    const key = saved[quiz.id]
+    if (key) markQuiz(quiz, key)
+  })
+  quizAnswered.value = document.querySelectorAll('.md-content .quiz.is-done').length
+  quizCorrect.value = document.querySelectorAll('.md-content .quiz.is-correct').length
+}
+onMounted(() => nextTick(restoreQuiz))
+watch(chapter, () => nextTick(restoreQuiz))
+
+function clearQuiz() {
+  if (!confirm('確定要清空本章的作答紀錄嗎？清空後無法復原。')) return
+  records.clear(slug.value)
   document.querySelectorAll<HTMLElement>('.md-content .quiz').forEach((quiz) => {
     delete quiz.dataset.done
     quiz.classList.remove('is-done', 'is-correct', 'is-wrong')
@@ -170,10 +190,10 @@ const tocH2 = computed(() => chapter.value?.toc.filter((t) => t.level === 2) ?? 
                   v-if="quizAnswered"
                   variant="text"
                   size="small"
-                  prepend-icon="mdi-restart"
-                  @click="resetQuiz"
+                  prepend-icon="mdi-delete-outline"
+                  @click="clearQuiz"
                 >
-                  重新作答
+                  清空紀錄
                 </v-btn>
               </v-sheet>
               <v-btn

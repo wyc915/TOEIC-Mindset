@@ -1,7 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import type { Chapter, ChapterMeta, ContentRepository, HomeContent, SearchEntry } from '#shared/types/content'
-import { renderMarkdown, slugify, stripLevels, toPlainText } from './markdown'
+import type { Chapter, ChapterMeta, ContentRepository, Exam, ExamMeta, HomeContent, SearchEntry } from '#shared/types/content'
+import { renderInline, renderMarkdown, slugify, stripLevels, toPlainText } from './markdown'
 
 interface RawDoc {
   slug: string
@@ -84,5 +84,64 @@ export class MarkdownContentRepository implements ContentRepository {
     const section = src.match(/^##\s+學習路線[\s\S]*?(?=^##\s|$(?![\s\S]))/m)?.[0] ?? ''
     const { html } = renderMarkdown(section.replace(/^##\s+.+$/m, ''), { baseURL: this.baseURL })
     return { learningPathHtml: html }
+  }
+
+  // ===== 模擬考：docs/exams/exam-N.md =====
+  private async loadExams(): Promise<Exam[]> {
+    const dir = join(this.docsDir, 'exams')
+    let files: string[] = []
+    try {
+      files = (await readdir(dir)).filter((f) => /^exam-\d+\.md$/.test(f))
+    } catch {
+      return []
+    }
+    const exams = await Promise.all(files.map(async (f) => this.parseExam(f.replace(/\.md$/, ''), await readFile(join(dir, f), 'utf8'))))
+    return exams.sort((a, b) => a.no - b.no)
+  }
+
+  private parseExam(slug: string, src: string): Exam {
+    const no = Number(slug.replace(/\D/g, ''))
+    const title = src.match(/^#\s+(.+)$/m)?.[1].trim() ?? slug
+    const summary = toPlainText(src.match(/^>\s*(.+)$/m)?.[1] ?? '')
+    const [head, body = ''] = src.split(/^##\s+試題\s*$/m)
+    const intro = head.replace(/^#\s+.+$/m, '').replace(/^>.*$/gm, '')
+    const questions: Exam['questions'] = []
+    const re = /^###\s+Q(\d+)\.\s+(.+)\n([\s\S]*?)(?=^###\s|(?![\s\S]))/gm
+    for (const m of body.matchAll(re)) {
+      const [, n, heading, rest] = m
+      const start = heading.search(/\(A\)\s/)
+      const answer = rest.match(/答案：\s*\(([A-H])\)/)?.[1]
+      if (start < 0 || !answer) continue
+      const parts = heading.slice(start).split(/\s*\(([A-H])\)\s*/)
+      const options: { key: string; text: string }[] = []
+      for (let i = 1; i < parts.length; i += 2) options.push({ key: parts[i], text: renderInline(parts[i + 1].trim()) })
+      const link = rest.match(/\[([^\]]+)\]\(([\w-]+)\.md\)/)
+      questions.push({
+        id: `q${n}`,
+        no: Number(n),
+        stem: renderInline(heading.slice(0, start).trim()),
+        options,
+        answer,
+        explanation: renderMarkdown(rest.replace(/\*\*答案：\s*\([A-H]\)\*\*。?/, ''), { baseURL: this.baseURL }).html,
+        chapter: link ? { slug: link[2], title: link[1].replace(/^第\s*\d+\s*章\s*/, '') } : null,
+      })
+    }
+    return {
+      slug,
+      no,
+      title,
+      summary,
+      total: questions.length,
+      introHtml: renderMarkdown(intro, { baseURL: this.baseURL }).html,
+      questions,
+    }
+  }
+
+  async listExams(): Promise<ExamMeta[]> {
+    return (await this.loadExams()).map(({ slug, no, title, summary, total }) => ({ slug, no, title, summary, total }))
+  }
+
+  async getExam(slug: string): Promise<Exam | null> {
+    return (await this.loadExams()).find((e) => e.slug === slug) ?? null
   }
 }

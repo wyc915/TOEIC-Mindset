@@ -57,7 +57,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/api/search-index.json'],
+      routes: ['/', '/exams', '/api/search-index.json'],
     },
   },
 })
