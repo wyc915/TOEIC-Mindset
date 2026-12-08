@@ -105,10 +105,15 @@ onMounted(() => {
           >
             <template #append>
               <ClientOnly>
-                <span v-if="examRecords[e.slug]?.submittedAt" class="text-caption text-success">
+                <span v-if="examRecords[e.slug]?.submittedAt" class="d-flex align-center ga-1 text-caption text-success">
                   {{ examRecords[e.slug].score }}/{{ examRecords[e.slug].total }}
+                  <v-icon icon="mdi-check-circle" size="16" color="success">
+                    <v-tooltip activator="parent" location="end">已交卷</v-tooltip>
+                  </v-icon>
                 </span>
-                <v-icon v-else-if="examRecords[e.slug]" icon="mdi-progress-pencil" size="16" color="warning" />
+                <v-icon v-else-if="examRecords[e.slug]" icon="mdi-progress-pencil" size="16" color="warning">
+                  <v-tooltip activator="parent" location="end">作答中</v-tooltip>
+                </v-icon>
               </ClientOnly>
             </template>
           </v-list-item>
