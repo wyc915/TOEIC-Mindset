@@ -6,6 +6,7 @@
 
 - 掌握六大情境的高頻單字
 - 背熟 Part 5 常考的動詞 / 名詞搭配
+- 熟記 Part 5 高頻動詞、形容詞、副詞
 - 分辨長得像或意思像的易混淆字
 
 ---
@@ -72,7 +73,84 @@
 | renovate / renovation | 整修 | construction | 建設 |
 | launch | 推出 | supplier / vendor | 供應商 |
 
-## 6. Part 5 常考搭配詞 🟡
+## 6. 製造、品質與設施 🟡
+
+| 單字 | 意思 | 單字 | 意思 |
+|---|---|---|---|
+| manufacture / manufacturer | 製造 / 製造商 | facility | 設施、廠房 |
+| equipment | 設備（不可數） | maintenance | 維修保養 |
+| inspect / inspection | 檢查 | procedure | 程序 |
+| assemble / assembly | 組裝 | malfunction | 故障 |
+| productivity | 生產力 | output | 產量 |
+| durable | 耐用的 | specifications | 規格 |
+| premises | 場地、建築物內 | hazard | 危險 |
+
+## 7. 行銷、業務與客戶 🟡
+
+| 單字 | 意思 | 單字 | 意思 |
+|---|---|---|---|
+| advertise / advertisement | 廣告 | campaign | （行銷）活動 |
+| survey | 問卷調查 | feedback | 意見回饋 |
+| competitor | 競爭對手 | market share | 市占率 |
+| target | 目標 | brochure / catalog | 手冊 / 型錄 |
+| demonstration | 示範 | quote / quotation | 報價 |
+| subscription | 訂閱 | membership | 會員資格 |
+| attract | 吸引 | represent / representative | 代表 / 業務代表 |
+| potential customer | 潛在客戶 | loyal customer | 忠實顧客 |
+
+## 8. 公告、交通與日常活動 🟢
+
+| 單字 | 意思 | 單字 | 意思 |
+|---|---|---|---|
+| notice / announcement | 公告 | closure | 關閉 |
+| resume | 恢復（營業） | detour | 繞道 |
+| commute / commuter | 通勤 / 通勤者 | fare | 車資 |
+| admission | 入場（費） | exhibition / exhibit | 展覽 |
+| banquet / reception | 宴會 / 招待會 | refreshments | 茶點 |
+| be located in | 位於 | parking lot | 停車場 |
+| manual | 使用手冊 | inconvenience | 不便 |
+
+## 9. Part 5 高頻動詞 🟡
+
+| 單字 | 意思 | 單字 | 意思 |
+|---|---|---|---|
+| accommodate | 容納；配合 | accompany | 陪同 |
+| implement | 實施 | oversee / supervise | 監督 |
+| confirm | 確認 | finalize | 定案 |
+| notify / inform + 人 + of | 通知某人某事 | remind + 人 + to V | 提醒某人做… |
+| exceed | 超過 | renew | 續約、續訂 |
+| facilitate | 促進、使容易 | enhance | 提升 |
+| allocate | 分配 | anticipate | 預期 |
+| attribute A to B | 把 A 歸功於 B | commend | 表揚 |
+| explore | 探討 | complete (a form) | 填寫（表格） |
+
+## 10. Part 5 高頻形容詞 🟡
+
+| 單字 | 意思 | 單字 | 意思 |
+|---|---|---|---|
+| available | 可取得的；有空的 | valuable | 有價值的 |
+| mandatory / optional | 強制的 / 選擇性的 | confidential | 機密的 |
+| temporary / permanent | 暫時的 / 永久的 | tentative | 暫定的 |
+| relevant | 相關的 | thorough | 徹底的 |
+| valid | 有效的 | compatible (with) | 相容的 |
+| extensive | 廣泛的 | overwhelming | 壓倒性的 |
+| courteous | 有禮貌的 | renowned (for) | 有名的 |
+| affordable | 負擔得起的 | upcoming | 即將到來的 |
+| competitive | 有競爭力的 | previous | 先前的 |
+
+## 11. Part 5 高頻副詞 🔴
+
+| 單字 | 意思 | 單字 | 意思 |
+|---|---|---|---|
+| approximately | 大約 | conveniently (located) | （位置）便利地 |
+| temporarily | 暫時地 | significantly / considerably | 大幅地 |
+| steadily | 穩定地 | relatively | 相對地 |
+| unanimously | 一致地 | reluctantly | 勉強地 |
+| promptly | 迅速地、準時地 | currently | 目前 |
+| shortly (after / before) | 不久（之後 / 之前） | previously | 先前 |
+| regularly | 定期地 | thoroughly | 徹底地 |
+
+## 12. Part 5 常考搭配詞 🟡
 
 | 搭配 | 意思 |
 |---|---|
@@ -93,8 +171,18 @@
 | **at your earliest convenience** | 盡早 |
 | **in advance** | 事先 |
 | **effective** immediately / as of May 1 | 立即 / 自 5 月 1 日起生效 |
+| **take effect** | 生效 |
+| **call off** | 取消（= cancel） |
+| **deliver** a speech / presentation | 發表演說 / 簡報 |
+| **be followed by** | 接著是… |
+| **apologize for** any inconvenience | 造成不便，敬請見諒 |
+| **under** budget / **ahead of** schedule | 低於預算 / 比預定提早 |
+| **exceed** the target / expectations | 超越目標 / 預期 |
+| **be renowned for** | 以…聞名 |
+| **upon** arrival / request | 一抵達就… / 應要求 |
+| **free** admission | 免費入場 |
 
-## 7. 易混淆字 🔴
+## 13. 易混淆字 🔴
 
 | 字組 | 差別 |
 |---|---|
@@ -112,6 +200,18 @@
 | **expand** / **extend** | expand 擴大規模；extend 延長（期限、時間） |
 | **cooperation** / **corporation** | cooperation 合作；corporation 公司 |
 | **assure** / **ensure** / **insure** | assure + 人（向人保證）；ensure 確保；insure 投保 |
+| **inspect** / **expect** / **suspect** | 檢查 / 預期 / 懷疑 |
+| **confirm** / **conform** | 確認 / 遵從（conform to） |
+| **resume** / **assume** / **consume** | 恢復 / 假定、承擔 / 消耗 |
+| **exceed** / **proceed** / **succeed** / **precede** | 超過 / 繼續進行 / 成功、繼任 / 在…之前 |
+| **admission** / **permission** / **commission** | 入場 / 許可 / 佣金 |
+| **accommodate** / **accompany** | 容納 / 陪同 |
+| **confidential** / **confident** | 機密的 / 有信心的 |
+| **thorough** / **through** / **though** | 徹底的 / 穿過 / 雖然 |
+| **valuable** / **available** | 有價值的 / 可取得的 |
+| **commend** / **commence** | 表揚 / 開始 |
+| **oversee** / **overlook** | 監督 / 忽略 |
+| **unanimously** / **anonymously** | 一致地 / 匿名地 |
 
 ## 常見陷阱
 
@@ -168,8 +268,129 @@
 
 **答案：(B)**。🔴 延長「期限」用 extend；expand / enlarge 是擴大規模、尺寸。
 
+### Q12. Due to the heavy rain, the outdoor concert has been ------- until next Saturday. (A) attended (B) reserved (C) postponed (D) prevented
+
+**答案：(C)**。postpone A until + 時間（把 A 延到…）。有 until next Saturday 就是「延期」。
+
+### Q13. Ms. Kim was ------- to regional sales director after ten years with the company. (A) promoted (B) applied (C) resigned (D) retired
+
+**答案：(A)**。be promoted to + 職位（升遷為…）。retire / resign 是離職，apply 要接 for。
+
+### Q14. Please keep your ------- so that you can return the item within 30 days. (A) reception (B) recipient (C) receipt (D) recipe
+
+**答案：(C)**。退貨要留「收據」receipt。recipe 食譜、reception 接待處、recipient 收件人。
+
+### Q15. The hotel is ------- located near the airport and the convention center. (A) patiently (B) conveniently (C) previously (D) eventually
+
+**答案：(B)**。conveniently located（位置便利）是飯店、辦公室廣告的固定說法。
+
+### Q16. The technician will ------- the machine to find out why it stopped working. (A) expect (B) respect (C) inspect (D) suspect
+
+**答案：(C)**。找出故障原因 → 「檢查」inspect。expect 預期、suspect 懷疑、respect 尊重。
+
+### Q17. Employees who travel for work can be ------- for meals and hotel costs. (A) recruited (B) reimbursed (C) reviewed (D) replaced
+
+**答案：(B)**。be reimbursed for + 費用（費用可報銷）。出差相關題的高頻字。
+
+### Q18. The new manager plans to ------- a more flexible work schedule next month. (A) implement (B) import (C) imply (D) impress
+
+**答案：(A)**。implement a policy / plan / schedule（實施政策、計畫）。
+
+### Q19. The safety training is ------- for all new factory workers, so no one may skip it. (A) mandatory (B) flexible (C) voluntary (D) optional
+
+**答案：(A)**。後半句「沒人可以缺席」→ 強制的 mandatory。optional / voluntary 都是「自由參加」，意思相反。
+
+### Q20. The renovation was finished ahead of schedule and well under -------. (A) invoice (B) revenue (C) budget (D) profit
+
+**答案：(C)**。under budget（低於預算）常和 ahead of schedule（比預定提早）一起出現。
+
+### Q21. Our customer service team will respond to your ------- within 24 hours. (A) itinerary (B) invoice (C) inventory (D) inquiry
+
+**答案：(D)**。客服回覆的是「詢問」inquiry。inventory 庫存、itinerary 行程表、invoice 請款單。
+
+### Q22. Mr. Ortiz will ------- the team while Ms. Lee is on maternity leave. (A) overcome (B) overhear (C) overlook (D) oversee
+
+**答案：(D)**。主管請假期間由他「監督、管理」團隊 → oversee。🔴 overlook 是「忽略」，長得像但意思不同。
+
+### Q23. Tickets for the trade show are ------- at the entrance or online. (A) reliable (B) capable (C) available (D) valuable
+
+**答案：(C)**。be available at / online（可在…取得、買到）。valuable 是「有價值的」。
+
+### Q24. Please ------- the attached form and return it to the HR department by Friday. (A) complete (B) comply (C) complain (D) compete
+
+**答案：(A)**。complete a form（填寫表格）。comply 要接 with。
+
+### Q25. The new branch office will ------- up to 200 employees. (A) acknowledge (B) accommodate (C) accompany (D) accumulate
+
+**答案：(B)**。accommodate + 人數（容納多少人）。accompany 是「陪同」。
+
+### Q26. Ms. Wong called the supplier to ------- that the shipment had been sent. (A) contain (B) conform (C) confirm (D) consult
+
+**答案：(C)**。confirm that + 子句（確認…）。🔴 conform 是「遵從」（conform to），只差一個字母。
+
+### Q27. All information provided by our clients is kept strictly -------. (A) confidential (B) confident (C) conditional (D) consecutive
+
+**答案：(A)**。keep … confidential（保密）。confident 是「有信心的」。
+
+### Q28. Construction of the new library is expected to take ------- eighteen months. (A) accordingly (B) approximately (C) previously (D) recently
+
+**答案：(B)**。數字前面的副詞 → approximately（大約）。也常見 nearly、about。
+
+### Q29. The marketing team conducted a ------- to find out what customers think of the new product. (A) survey (B) surface (C) supply (D) summary
+
+**答案：(A)**。conduct a survey（做問卷調查），目的是了解顧客看法。
+
+### Q30. The museum offers free ------- to students on Wednesdays. (A) permission (B) submission (C) admission (D) commission
+
+**答案：(C)**。free admission（免費入場）。permission 許可、submission 提交、commission 佣金。
+
+### Q31. We apologize for any ------- caused by the elevator repairs. (A) inconsistency (B) inconvenience (C) incentive (D) independence
+
+**答案：(B)**。apologize for any inconvenience（造成不便，敬請見諒）是公告的固定句。
+
+### Q32. Ms. Patel has a ------- understanding of international tax law. (A) thought (B) through (C) though (D) thorough
+
+**答案：(D)**。a thorough understanding（透徹的了解）。through / though / thought 是常見拼字陷阱。
+
+### Q33. Applicants must have at least three years of ------- experience. (A) reluctant (B) redundant (C) resistant (D) relevant
+
+**答案：(D)**。relevant experience（相關經驗）是徵才廣告的高頻搭配。
+
+### Q34. Due to high demand, the product is temporarily out of -------. (A) stage (B) stock (C) storage (D) step
+
+**答案：(B)**。out of stock（缺貨）。high demand 是缺貨的原因。
+
+### Q35. The board ------- approved the proposal, with all twelve members voting in favor. (A) unfortunately (B) unanimously (C) anonymously (D) uniquely
+
+**答案：(B)**。全體贊成 → unanimously（一致地）。🔴 anonymously 是「匿名地」，長得很像。
+
+### Q36. Please ------- Mr. Davis of any changes to the meeting schedule. (A) describe (B) announce (C) explain (D) notify
+
+**答案：(D)**。notify + 人 + of + 事（通知某人某事）。announce / explain / describe 後面不能直接接人再接 of。
+
+### Q37. Ms. Chen is ------- for her expertise in renewable energy. (A) removed (B) reminded (C) renewed (D) renowned
+
+**答案：(D)**。be renowned for（以…聞名）= be famous for / be known for。
+
+### Q38. The store will ------- normal business hours after the holiday. (A) assume (B) presume (C) consume (D) resume
+
+**答案：(D)**。resume（恢復）營業。assume 假定、consume 消耗、presume 推測。
+
+### Q39. Free shipping is available for orders that ------- $50. (A) proceed (B) exceed (C) precede (D) succeed
+
+**答案：(B)**。exceed + 金額 / 數量（超過）。
+
+### Q40. Customers who sign up for a one-year ------- will receive a 20 percent discount. (A) subscription (B) description (C) inscription (D) prescription
+
+**答案：(A)**。sign up for a subscription（訂閱）。prescription 是處方箋。
+
+### Q41. Ms. Ahn will ------- the new employees on a tour of the factory. (A) accompany (B) acquire (C) accommodate (D) accumulate
+
+**答案：(A)**。accompany + 人（陪同某人）。🔴 accommodate 是「容納」，兩字常一起出現在選項裡。
+
 ## 本章回顧
 
-- 依情境背：辦公室、人事、會議出差、購物物流、財務
+- 依情境背：辦公室、人事、會議出差、購物物流、財務、製造、行銷、公告
+- Part 5 單字題常考高頻動詞、形容詞、副詞，要連搭配一起背
 - **背搭配**：meet the deadline、place an order、comply with、be eligible for
 - 易混淆：rise / raise、affect / effect、economic / economical

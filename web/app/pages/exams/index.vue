@@ -20,7 +20,7 @@ function statusOf(slug: string) {
       <header class="mb-6">
         <h1 class="chapter-title">模擬考</h1>
         <p class="text-body-large text-medium-emphasis mt-2">
-          依文法軌（第 2–10 章）出題，每份 30 題、仿實際 Part 5 句子填空。每份只能作答一次，成績存在這個瀏覽器。
+          模擬考 1–5 依文法軌（第 2–10 章）出題，6–7 為單字題（第 14 章）；每份 30 題、仿實際 Part 5 句子填空。每份只能作答一次，成績存在這個瀏覽器。
         </p>
       </header>
       <v-row dense>
