@@ -53,6 +53,11 @@ const quizAnswered = ref(0)
 const quizCorrect = ref(0)
 const records = useQuizRecords()
 
+// 依本章題數換算成百分制：每題 100 / 題數 分，未作答以 0 分計
+const quizScore = computed(() => (quizTotal.value ? Math.round((quizCorrect.value / quizTotal.value) * 100) : 0))
+const quizPerPoint = computed(() => (quizTotal.value ? Math.round((100 / quizTotal.value) * 10) / 10 : 0))
+const quizScoreColor = computed(() => (quizScore.value >= 80 ? 'success' : quizScore.value >= 60 ? 'warning' : 'error'))
+
 /** 標示一題的作答結果（點選或從紀錄還原） */
 function markQuiz(quiz: HTMLElement, key: string) {
   if (quiz.dataset.done) return
@@ -197,8 +202,13 @@ const tocH2 = computed(() => chapter.value?.toc.filter((t) => t.level === 2) ?? 
           <v-fab-transition>
             <div v-if="(hasDetailsQa || quizTotal) && qaInView" class="qa-fab">
               <v-sheet v-if="quizTotal" class="quiz-score" color="surface-container-high" rounded="lg" elevation="3">
-                <v-icon icon="mdi-target" size="20" />
-                答對 <b>{{ quizCorrect }}</b> / 已作答 {{ quizAnswered }}（共 {{ quizTotal }} 題）
+                <span class="quiz-points" :class="`text-${quizScoreColor}`">
+                  得分 <b>{{ quizScore }}</b> 分
+                  <v-tooltip activator="parent" location="top">
+                    滿分 100，共 {{ quizTotal }} 題，每題 {{ quizPerPoint }} 分；未作答以 0 分計
+                  </v-tooltip>
+                </span>
+                <span class="quiz-detail">答對 <b>{{ quizCorrect }}</b> / 已作答 {{ quizAnswered }}（共 {{ quizTotal }} 題）</span>
                 <v-btn
                   v-if="quizAnswered"
                   variant="text"

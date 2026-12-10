@@ -240,7 +240,17 @@ body {
   padding: 6px 8px 6px 14px;
   min-height: 44px;
   font-size: 0.95rem;
+  flex-wrap: wrap;
   b { color: rgb(var(--v-theme-success)); font-size: 1.1rem; }
+  .quiz-points {
+    font-weight: 600;
+    padding-right: 8px;
+    margin-right: 2px;
+    border-right: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+    cursor: help;
+    b { color: inherit; font-size: 1.35rem; }
+  }
+  .quiz-detail { opacity: 0.85; }
 }
 
 // ===== 選擇題（點選作答） =====
