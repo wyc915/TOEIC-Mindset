@@ -116,7 +116,20 @@ function clearQuiz() {
   document.querySelector('.md-content .sec-practice')?.scrollIntoView({ behavior: 'smooth' })
 }
 
+// 單字章節：單字表加發音按鈕
+const SPEAK_CHAPTERS = ['14-vocabulary']
+const { speak, decorate } = useSpeakWords()
+function decorateSpeak() {
+  if (!SPEAK_CHAPTERS.includes(slug.value)) return
+  const root = document.querySelector('.md-content')
+  if (root) decorate(root)
+}
+onMounted(() => nextTick(decorateSpeak))
+watch(chapter, () => nextTick(decorateSpeak))
+
 function onMdClick(e: MouseEvent) {
+  const say = (e.target as HTMLElement).closest<HTMLButtonElement>('.speak-btn')
+  if (say) return speak(say.dataset.say ?? '')
   const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.quiz-opt')
   if (btn) return answerQuiz(btn)
   onContentClick(e)
