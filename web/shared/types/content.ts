@@ -7,6 +7,8 @@ export interface ChapterMeta {
   summary: string
   /** 本章可點選作答的練習題 id（用來判斷是否全部作答完畢） */
   quizIds?: string[]
+  /** 與 quizIds 對應的正確答案 */
+  quizAnswers?: string[]
 }
 
 export interface TocItem {

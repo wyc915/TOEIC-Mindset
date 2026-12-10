@@ -43,5 +43,14 @@ export function useQuizRecords() {
     return quizIds.every((id) => r[id])
   }
 
-  return { records, get, set, clear, isComplete }
+  /** 本章得分（百分制，未作答以 0 分計）；尚未作答任何題目時回傳 null */
+  const score = (slug: string, quizIds?: string[], quizAnswers?: string[]): number | null => {
+    if (!quizIds?.length || !quizAnswers?.length) return null
+    const r = get(slug)
+    if (!quizIds.some((id) => r[id])) return null
+    const correct = quizIds.filter((id, i) => r[id] && r[id] === quizAnswers[i]).length
+    return Math.round((correct / quizIds.length) * 100)
+  }
+
+  return { records, get, set, clear, isComplete, score }
 }

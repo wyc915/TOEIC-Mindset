@@ -8,7 +8,8 @@ const { records: examRecords } = useExamRecords()
 const { mdAndUp, md } = useDisplay()
 const route = useRoute()
 const { isRead, read } = useProgress()
-const { isComplete } = useQuizRecords()
+const { isComplete, score } = useQuizRecords()
+const scoreColor = (s: number) => (s >= 80 ? 'success' : s >= 60 ? 'warning' : 'error')
 const themeMode = useThemeMode()
 
 const drawer = ref(false)
@@ -82,6 +83,14 @@ onMounted(() => {
             <template #append>
               <span class="d-flex align-center ga-1">
                 <ClientOnly>
+                  <span
+                    v-if="score(c.slug, c.quizIds, c.quizAnswers) !== null"
+                    class="text-caption font-weight-bold"
+                    :class="`text-${scoreColor(score(c.slug, c.quizIds, c.quizAnswers)!)}`"
+                  >
+                    {{ score(c.slug, c.quizIds, c.quizAnswers) }}分
+                    <v-tooltip activator="parent" location="end">練習題得分（滿分 100）</v-tooltip>
+                  </span>
                   <v-icon v-if="isComplete(c.slug, c.quizIds)" icon="mdi-pencil-circle" size="16" color="tertiary">
                     <v-tooltip activator="parent" location="end">練習題已全部作答</v-tooltip>
                   </v-icon>
