@@ -506,3 +506,50 @@ body {
     background: rgba(var(--v-theme-primary), 0.24);
   }
 }
+
+// Part 7 閱讀題組：寬螢幕左文右題，文章固定在畫面上
+.reading-group {
+  margin-bottom: 2.5rem;
+}
+.reading-passage {
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  border-radius: 16px;
+  background: rgb(var(--v-theme-surface-container));
+}
+.reading-title {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: rgb(var(--v-theme-primary));
+}
+.reading-doc {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+  border-radius: 12px;
+  background: rgb(var(--v-theme-surface));
+  line-height: 1.7;
+}
+.reading-label {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-bottom: 0.25rem;
+}
+.reading-gist { margin: 0; }
+.exam-wrap.is-reading .quiz-opts { grid-template-columns: 1fr; }
+
+@media (min-width: 1264px) {
+  .exam-wrap.is-reading { max-width: 1240px; }
+  .reading-group {
+    display: grid;
+    grid-template-columns: minmax(0, 11fr) minmax(0, 10fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+  .reading-passage {
+    position: sticky;
+    top: 140px;
+    max-height: calc(100vh - 156px);
+    overflow-y: auto;
+  }
+}

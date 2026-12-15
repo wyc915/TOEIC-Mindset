@@ -45,6 +45,10 @@ export interface ExamMeta {
   title: string
   summary: string
   total: number
+  /** 對應的考試大題 */
+  part: 'Part 5' | 'Part 7'
+  /** 建議作答時間（分鐘） */
+  minutes: number
 }
 
 export interface ExamQuestion {
@@ -58,10 +62,24 @@ export interface ExamQuestion {
   explanation: string
   /** 對應複習章節 */
   chapter: { slug: string; title: string } | null
+  /** 閱讀題型（細節題、推論題…），Part 5 沒有 */
+  type?: string
+  /** 所屬閱讀題組在 passages 中的索引，Part 5 沒有 */
+  passage?: number
+}
+
+/** 閱讀題組的文章；雙篇、三篇題組會有多份文件 */
+export interface ExamPassage {
+  title: string
+  docs: { label: string; html: string }[]
+  /** 中文大意，交卷後才顯示 */
+  gist: string
 }
 
 export interface Exam extends ExamMeta {
   introHtml: string
+  /** Part 7 的閱讀文章；Part 5 為空陣列 */
+  passages: ExamPassage[]
   questions: ExamQuestion[]
 }
 

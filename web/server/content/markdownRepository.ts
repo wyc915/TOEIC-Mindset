@@ -109,6 +109,24 @@ export class MarkdownContentRepository implements ContentRepository {
     const summary = toPlainText(src.match(/^>\s*(.+)$/m)?.[1] ?? '')
     const [head, body = ''] = src.split(/^##\s+試題\s*$/m)
     const intro = head.replace(/^#\s+.+$/m, '').replace(/^>.*$/gm, '')
+    // Part 7 題組：「### 題組 n：標題」後接文章，每份文件以 #### 開頭
+    const passages: Exam['passages'] = []
+    const passageStarts: number[] = []
+    for (const m of body.matchAll(/^###\s+題組\s*\d+：(.+)\n([\s\S]*?)(?=^###\s)/gm)) {
+      const [content, gist = ''] = m[2].split(/^大意：/m)
+      passageStarts.push(m.index)
+      passages.push({
+        title: m[1].trim(),
+        docs: content
+          .split(/^####\s+/m)
+          .slice(1)
+          .map((d) => {
+            const nl = d.indexOf('\n')
+            return { label: d.slice(0, nl).trim(), html: renderMarkdown(d.slice(nl + 1), { baseURL: this.baseURL }).html }
+          }),
+        gist: gist.trim(),
+      })
+    }
     const questions: Exam['questions'] = []
     const re = /^###\s+Q(\d+)\.\s+(.+)\n([\s\S]*?)(?=^###\s|(?![\s\S]))/gm
     for (const m of body.matchAll(re)) {
@@ -126,7 +144,11 @@ export class MarkdownContentRepository implements ContentRepository {
         stem: renderInline(heading.slice(0, start).trim()),
         options,
         answer,
-        explanation: renderMarkdown(rest.replace(/\*\*答案：\s*\([A-H]\)\*\*。?/, ''), { baseURL: this.baseURL }).html,
+        explanation: renderMarkdown(rest.replace(/\*\*答案：\s*\([A-H]\)\*\*。?/, '').replace(/^題型：.*$/m, ''), {
+          baseURL: this.baseURL,
+        }).html,
+        type: rest.match(/^題型：(.+)$/m)?.[1].trim(),
+        passage: passages.length ? passageStarts.findLastIndex((s) => s < m.index) : undefined,
         chapter: link ? { slug: link[2], title: link[1].replace(/^第\s*\d+\s*章\s*/, '') } : null,
       })
     }
@@ -136,13 +158,16 @@ export class MarkdownContentRepository implements ContentRepository {
       title,
       summary,
       total: questions.length,
+      part: passages.length ? 'Part 7' : 'Part 5',
+      minutes: Number(head.match(/建議時間：(\d+)\s*分鐘/)?.[1] ?? 10),
+      passages,
       introHtml: renderMarkdown(intro, { baseURL: this.baseURL }).html,
       questions,
     }
   }
 
   async listExams(): Promise<ExamMeta[]> {
-    return (await this.loadExams()).map(({ slug, no, title, summary, total }) => ({ slug, no, title, summary, total }))
+    return (await this.loadExams()).map(({ slug, no, title, summary, total, part, minutes }) => ({ slug, no, title, summary, total, part, minutes }))
   }
 
   async getExam(slug: string): Promise<Exam | null> {
