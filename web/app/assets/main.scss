@@ -561,6 +561,6 @@ body {
   .md-content .reading-doc table {
     min-width: 0;
     font-size: 0.8rem;
-    th, td { padding: 6px; white-space: normal; }
+    th, td { min-width: 0 !important; padding: 6px; white-space: normal; }
   }
 }
